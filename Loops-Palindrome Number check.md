@@ -16,7 +16,12 @@ To write a Python program that checks whether a given number is a **palindrome**
    - Else, print that it is not a palindrome.
 
 ## 🧾 Program
-Add code Here
+<img width="656" height="286" alt="Screenshot 2026-12-10 204941" src="https://github.com/user-attachments/assets/9eca9ff0-8d90-4ae4-9303-33018d2811e4" />
+
+
+
 ## Output
+<img width="405" height="216" alt="Screenshot 2026-12-10 204948" src="https://github.com/user-attachments/assets/7a75b1ad-2da8-4812-a5f4-38ba1ce0c5a6" />
 
 ## Result
+Thus, the Python program to generate Pascal's Triangle for the given number of rows was written and executed successfully, and the output was verified.
